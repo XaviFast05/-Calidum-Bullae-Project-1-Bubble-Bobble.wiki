@@ -1,1 +1,1 @@
-This is about Bubble Bobble
+![](https://i.redd.it/who-the-fuck-is-this-v0-tsihnbisksjb1.jpg?s=ed53c5d0a5a57a1b52af5e5e73f6767a613e3ff0)This is about Bubble Bobble
