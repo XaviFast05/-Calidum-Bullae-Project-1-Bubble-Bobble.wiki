@@ -22,6 +22,7 @@ Xavier Chaparro
 
 # Game Title
 ![BUBBLE BOBBLE](https://i.pinimg.com/originals/16/a6/ee/16a6eef871867c66a60e9dd43d5753c4.png)
+
 _Bubble Bobble_
 
 # Game Description
@@ -29,6 +30,9 @@ _Bubble Bobble_
 [Bubble Bobble](https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)) is an action-platformer game developed and published by [Taito](https://en.wikipedia.org/wiki/Taito) for arcades in 1986, and later released for the NES, the Amiga and a large number of other consoles throughout the years.
 
 In the game, two dragons, Bub and Bob, set out on an adventure to rescue their girlfriends from a place called the Cave of Monsters, a descending dungeon full of creatures. Bub and Bob must defeat all enemies in each of the 100 levels by trapping them in bubbles, in addition to collecting bonus items which will provide them with higher scores. (Text provisional)
+
+![](https://i.ytimg.com/vi/30tApcSaeYs/maxresdefault.jpg)
+![](https://i.pinimg.com/originals/bb/07/0f/bb070ff1ae816d3d552815add8f1d1f9.gif)
 
 # Sections Index
 
