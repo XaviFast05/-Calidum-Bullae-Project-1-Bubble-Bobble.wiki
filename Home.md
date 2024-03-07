@@ -37,7 +37,7 @@ In the game, two dragons, Bub and Bob, set out on an adventure to rescue their g
 # Sections Index
 
 1. Home
-2. General Analysis
+2. [General Analysis](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis)
 3. Design
 4. UI
 5. Audio
