@@ -27,9 +27,14 @@ _Bubble Bobble_
 
 # Game Description
 
-[Bubble Bobble](https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)) is an action-platformer game developed and published by [Taito](https://en.wikipedia.org/wiki/Taito) for arcades in 1986, and later released for the NES, the Amiga and a large number of other consoles throughout the years.
+[Bubble Bobble](https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)) is a classic arcade-style, action platformer made and published by [Taito](https://en.wikipedia.org/wiki/Taito). It was first launched for arcades in 1986, and then for a great number of home consoles like the NES.
 
-In the game, two dragons, Bub and Bob, set out on an adventure to rescue their girlfriends from a place called the Cave of Monsters, a descending dungeon full of creatures. Bub and Bob must defeat all enemies in each of the 100 levels by trapping them in bubbles, in addition to collecting bonus items which will provide them with higher scores. (Text provisional)
+Join Bub and Bob, two lovable dragons, on their quest to rescue their girlfriends from the clutches of the evil wizard, Baron von Blubba. To save the day, you must navigate through a series of increasingly challenging levels filled with enemies and obstacles.
+
+Use Bub and Bob's unique ability to blow bubbles to trap enemies and then burst them to defeat them. But be careful, if you're not quick enough, the bubbles can pop on their own, releasing the enemies trapped inside!
+
+Each level presents new challenges and surprises, from tricky enemy patterns to cleverly hidden secrets. Collect power-ups along the way to enhance your bubble-bursting abilities and increase your chances of success.
+
 
 ![](https://i.ytimg.com/vi/30tApcSaeYs/maxresdefault.jpg)
 ![](https://i.pinimg.com/originals/bb/07/0f/bb070ff1ae816d3d552815add8f1d1f9.gif)
@@ -43,5 +48,3 @@ In the game, two dragons, Bub and Bob, set out on an adventure to rescue their g
 5. Audio
 6. Art
 7. References
-
-[BUBBLE BOBBLE](https://github.com/XaviFast05/Test1/wiki/Bubble-bobble)
