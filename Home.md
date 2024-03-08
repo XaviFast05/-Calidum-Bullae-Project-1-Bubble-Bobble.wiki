@@ -43,8 +43,8 @@ Each level presents new challenges and surprises, from tricky enemy patterns to 
 
 1. Home
 2. [General Analysis](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis)
-3. Design
-4. UI
-5. Audio
-6. Art
-7. References
+3. [Design](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Design)
+4. [UI](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/UI)
+5. [Audio](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Audio)
+6. [Art](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Art)
+7. [References](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/References)
