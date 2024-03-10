@@ -74,4 +74,4 @@ The game has 4 control inputs 2 times, 1 for each player, which are:
 * **Joystick**: Moving the player.
 * **Buttons A and B**: One for jumping and the other for attacking with the bubbles.
 
-
+![](https://upload.wikimedia.org/wikipedia/commons/8/87/Bubble_Bobble_arcade_machine.jpg)
