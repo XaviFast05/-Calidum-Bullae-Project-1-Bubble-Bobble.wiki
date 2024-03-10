@@ -16,9 +16,6 @@ Although the whole game is composed of 100 levels, in our recreation are 5 compl
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
 
-|  **Item**  | **Description**  |  **Points**  |
-|------------|------------------|--------------|
-|
 
 |  **Enemy**  | **Description**  |  **Sprite**  |
 |-------------|------------------|--------------|
