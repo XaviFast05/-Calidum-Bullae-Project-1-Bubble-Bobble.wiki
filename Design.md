@@ -1,5 +1,8 @@
 # Page Content
 
+
+
+
 # Narrative structure
 In the whimsical world of Bubble Bobble, two cheerful brontosauruses named Bub and Bob reside in a magical forest. Their idyllic lives are disrupted when the nefarious "Baron Von Blubba" kidnaps their girlfriends. Determined to rescue them, Bub and Bob embark on a quest through the treacherous Cave of Monsters, comprising 100 challenging levels.
 
