@@ -3,7 +3,7 @@ As many games, Bubble Bobble has it's own unice ui an menu's system, here we wil
 Workflow of menus:
 When you open the  game, the first menu to apear is the title menu
 
-![image](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/assets/157905893/f266b407-67c8-410a-b531-773b0ae818d5)
+![image](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/assets/157905893/f266b407-67c8-410a-b531-773b0ae818d5) 
 
 From here we can already see the player score ui on top of the screen, this element of the UI will only disappear on the intro screen.
 In this menu we can only press any button to go to the player selection screen, that looks like this;
@@ -32,6 +32,7 @@ Winning:
 It's practically the same, it just does an animation about you successing in your journey and then takes you to the credits screen.
 
 
+## HUD
 
 
 
