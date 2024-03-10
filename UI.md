@@ -16,6 +16,14 @@ Heree we can insert a coin and it will take us to the intro screen, which consis
 
 after this, you play the game without a single menu till you end it or you lose.
 
+Loosing:
+When you lose, it may take you to a score menu when you break a record on the top 5 list, if there is no score on the tope, you must score higher than 30k to see that screen, otherwise it will take you directly to the progress screen.
+
+Winning: 
+It's practically the same, it just does an animation about you successing in your journey.
+
+
+
 
 
 
