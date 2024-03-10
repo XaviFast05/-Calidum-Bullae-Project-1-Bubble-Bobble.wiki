@@ -28,34 +28,44 @@ Each level boasts its own unique soundtrack, adding depth and variety to the exp
 * [Bubbles](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Sprites/ItemsBubbles/bubbles.png) 
 * [Items](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Sprites/ItemsBubbles/items.png)
 
-Enemies
-In the [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Enemies) folder, we can find the sprite sheets for all the enemies that will be appearing in the implemented levels, which include: [Banebou](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/banebouSprite.png), [Hidegons](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/hidegonsSprite.png), [Maita](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/maitaSprite.png), [Monsta & Skel Monsta](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/monsta_SkelMonstaSprite.png), [Rascal](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/rascalSprite.png), [Super Drunk](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/superDrunkSprite.png), and finally, [Zenchan](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/zenchanSprite.png).
+## Enemies
 
-Banebou sprite sheet
+* [Bubble buster](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Sprites/Enemies/BubbleBusterSprite.png)
+* [Skel monsta](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Sprites/Enemies/SkelMonstaSprite.png)
+* [Grumple Gromit](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Sprites/Enemies/superDrunkSprite.png)
 
-Hidegons sprite sheet
+## UI
 
-Maita sprite sheet
+* [UI elements](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/tree/main/Resources/Sprites/ui)
 
-Monsta & Skel Monsta sprite sheet
+# Level Art
 
-Rascal sprite sheet
+Level 1
 
-Super Drunk sprite sheet
+Because it's the first level, its appearance is simple and clean, with a simple pattern of pink and red.
 
-Zenchan sprite sheet
+![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
 
-UI
-In the [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI) folder we can find the corresponding sprite sheets ordered by their appearance and their type, we can find sprite sheets for the extend event, the intro & gameplay, the ending, the scores, the standard font and the number font.
+Level 2
 
-[Intro & Gameplay](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/intro_gameplaySprite.png) sprite sheet
+The pattern this time is more complicated, rocky-like, having a more complicated layout.
 
-[Ending](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/endingSprite.png) sprite sheet
+![](https://adamdawes.com/retrogaming/bbguide/images/round02_large.gif)
 
-[Extend event](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/extendSprite.png) sprite sheet
+Level 3
 
-[Scores](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/scoreSprite.png) sprite sheet
+This level, which introduces the falling through the screen mechanic, has a fruit pattern at the sides.
 
-[Font](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/fontSprite.png) sprite sheet
+![](https://adamdawes.com/retrogaming/bbguide/images/round03_large.gif)
 
-[Number Font](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/numberPadSprite.png) sprite sheet
+Level 4
+
+With a mosaic pattern, this level has the platform layout in a way where it obligates the player to fall through the screen to arrive to the top.
+
+![](https://adamdawes.com/retrogaming/bbguide/images/round04_large.gif)
+
+Level 100
+
+The simple pattern and platform layout of the final level allows the big sprite of Grumple Gromit to be the main part of the level.
+
+![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
