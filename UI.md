@@ -1,5 +1,7 @@
 As many games, Bubble Bobble has it's own unice ui an menu's system, here we will analyse every aspect of the game's user inteface.
 
+## Menus
+
 Workflow of menus:
 When you open the  game, the first menu to apear is the title menu
 
@@ -34,6 +36,15 @@ It's practically the same, it just does an animation about you successing in you
 
 ## HUD
 
+There are 3 elements on bubble bobble's hud, the main one is the score indicator, that tells us the total score and how much each player obtained.
 
+![image](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/assets/157905893/4315f23d-e81e-4f54-9ae0-3384c4fa1025)
 
+We also have the letter bubbles, as we pick them up, they'll appear in the left side of the screen in order, to form the word "extend".
+
+![image](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/assets/157905893/e883263d-5c2c-4b78-b6a5-b92c88cc05fe)
+
+Finally we have the lives of the players, that are displayed as candys on the lower corner on the side  of each player,
+
+![image](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/assets/157905893/82660e08-85c6-43d5-ae97-6b09b1ded0b4)
 
