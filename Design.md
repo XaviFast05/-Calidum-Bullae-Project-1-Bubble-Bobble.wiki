@@ -16,6 +16,10 @@ Although the whole game is composed of 100 levels, in our recreation are 5 compl
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
 
+|  **Item**  | **Description**  |  **Points**  |
+|------------|------------------|--------------|
+|
+
 |  **Enemy**  | **Description**  |  **Sprite**  |
 |-------------|------------------|--------------|
 |Bubble buster|Strictly follows the player and if they are too much time alive, they will get mad, turning red and going faster and the final boss|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Zen-Chan.gif)|
@@ -51,6 +55,10 @@ Although the whole game is composed of 100 levels, in our recreation are 5 compl
 ## Final boss
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
+
+|  **Item**  | **Description**  |  **Points**  |
+|------------|------------------|--------------|
+|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_item_potion_lightning.png)|Gives the dinos the ability to blow lightning bubbles.| 1000 |
 
 |  **Enemy**  | **Description**  |  **Sprite**  |
 |-------------|------------------|--------------|
