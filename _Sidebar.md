@@ -10,4 +10,4 @@
 
 **6. [Art](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Art)**
 
-**7. [References](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/References)**
+**7. [External Links](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/External-Links)**
