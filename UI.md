@@ -1,6 +1,8 @@
 # Page content
 
-
+* [Menus](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/UI#menus)
+  - [Workflow of menus](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/UI#workflow-of-menus)
+* [HUD](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/UI#hud)
 
 # Menus
 
@@ -53,3 +55,10 @@ Finally we have the lives of the players, that are displayed as candys on the lo
 
 ![image](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/assets/157905893/82660e08-85c6-43d5-ae97-6b09b1ded0b4)
 
+1. [Home](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki)
+2. [General Analysis](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/General-Analysis)
+3. [Design](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Design)
+4. UI
+5. [Audio](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Audio)
+6. [Art](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Art)
+7. [External Links](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/External-Links)
