@@ -1,5 +1,11 @@
 # Page Content
-
+* [Narrative structure](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#narrative-structure)
+* [Analysis of each level](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#analysis-of-each-level)
+  - [Level 1](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#level-1)
+  - [Level 2](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#level-2)
+  - [Level 3](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#level-3)
+  - [Level 4](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#level-4)
+  - [Level 100](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#level-100)
 
 
 
@@ -49,7 +55,7 @@ Although the whole game is composed of 100 levels, in our recreation are 5 compl
 |Bubble buster|Strictly follows the player and if they are too much time alive, they will get mad, turning red and going faster and the final boss|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Zen-Chan.gif)|
 |Skel-Monsta|It is the invincible monster that appears after the time limit for a round has expired. It can only move vertically or horizontally at timed intervals. It can pass through walls, ceilings and floors, and speeds up until either the level is completed or a player is killed.|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Skel_Monster.gif)|
 
-## Final boss
+## Level 100
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
 
