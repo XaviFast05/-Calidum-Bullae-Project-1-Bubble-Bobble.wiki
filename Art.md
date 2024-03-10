@@ -1,5 +1,13 @@
 # Page Content
 
+* [Mood analysis](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Art#mood-analysis)
+* [Sprites](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Art#sprites)
+  - [Characters](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Art#characters)
+  - [Bubbles and items](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Art#bubbles-and-items)
+  - [Enemies](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Art#enemies)
+  - [UI](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Art#ui)
+* [Level Art](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Art#level-art)
+
 # Mood analysis
 Bubble Bobble exudes a comical and fun mood through its art and music. The visuals are vibrant and cute, featuring characters like Bub and Bob in a whimsical world. 
 
@@ -69,3 +77,11 @@ Level 100
 The simple pattern and platform layout of the final level allows the big sprite of Grumple Gromit to be the main part of the level.
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
+
+1. [Home](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki)
+2. [General Analysis](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/General-Analysis)
+3. [Design](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Design)
+4. [UI](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/UI)
+5. [Audio](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Audio)
+6. Art
+7. [External Links](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/External-Links)
