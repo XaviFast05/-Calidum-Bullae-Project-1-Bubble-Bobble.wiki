@@ -5,6 +5,14 @@ This page serves to organize external links by sections, indicating the pages us
 * [Taito](https://en.wikipedia.org/wiki/Taito) Wikipedia page
 
 # General Analysis Section
+* [platformer](https://en.wikipedia.org/wiki/Platformer) Wikipedia page
+* [Donkey Kong](https://en.wikipedia.org/wiki/Donkey_Kong_(arcade_game)) Wikipedia page
+* [Nintendo](https://en.wikipedia.org/wiki/Nintendo) Wikipedia page
+* [Snow bros](https://en.wikipedia.org/wiki/Snow_Bros.) Wikipedia page
+* [Toaplan](https://en.wikipedia.org/wiki/Toaplan) Wikipedia page
+* [Romstar](https://en.wikipedia.org/wiki/Romstar) Wikipedia page
+* [Nightmare in the Dark](https://en.wikipedia.org/wiki/Nightmare_in_the_Dark) Wikipedia page
+* [Paon](https://en.wikipedia.org/wiki/Paon_DP) Wikipedia page
 
 # Design Section
 
