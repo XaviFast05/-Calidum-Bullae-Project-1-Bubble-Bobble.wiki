@@ -11,13 +11,23 @@ Although the whole game is composed of 100 levels, in our recreation are 5 compl
 
 ## Level 1
 
+![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
+
 ## Level 2
+
+![](https://adamdawes.com/retrogaming/bbguide/images/round02_large.gif)
 
 ## Level 3
 
+![](https://adamdawes.com/retrogaming/bbguide/images/round03_large.gif)
+
 ## Level 4
 
+![](https://adamdawes.com/retrogaming/bbguide/images/round04_large.gif)
+
 ## Final boss
+
+![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
 
 # Gameplay
 In the game, each player takes control of one of the two dragons, maneuvering them across platforms, descending to lower levels, and leaping over gaps. Each level is confined to a single screen without left/right scrolling; however, players can drop through gaps at the bottom to reappear at the top. To progress, players must defeat a set number of enemies on each level by trapping them in bubbles and popping the bubbles upon collision. Defeated enemies transform into food items, granting extra points, with higher scores awarded for dispatching multiple enemies simultaneously. Bubbles have a limited lifespan before bursting, but players can use them as makeshift platforms to access unreachable areas. Occasionally, magic items appear, providing special abilities when collected. Special bubbles with elemental powers (fire, water, lightning) can also be utilized to attack enemies.
