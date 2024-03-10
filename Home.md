@@ -1,4 +1,4 @@
-# Cakidum Bullae Project 1: _Bubble Bobble_
+# Calidum Bullae Project 1: _Bubble Bobble_
 
 ![Logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQItNNOSG5jBAwCAXUvO6Dlp5ChRTTjKpI9BA&usqp=CAU)
 
