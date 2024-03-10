@@ -6,7 +6,17 @@
   - [Level 3](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#level-3)
   - [Level 4](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#level-4)
   - [Level 100](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#level-100)
-
+  - [Score items](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#Score-items)
+* [Gameplay](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#gameplay)
+* [Mechanics](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#mechanics)
+  - [Movement](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#movement)
+  - [Player](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#player)
+  - [Enemies](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#enemies)
+* [Checkpoints](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#checkpoints)
+* [Attacks](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#attacks)
+* [Power-Ups](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#power-ups)
+* [Score and Lives](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#score-and-lives)
+* [Controls](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Design#controls)
 
 
 # Narrative structure
