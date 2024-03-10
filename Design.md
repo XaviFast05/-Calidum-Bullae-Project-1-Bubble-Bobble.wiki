@@ -16,35 +16,58 @@ Although the whole game is composed of 100 levels, in our recreation are 5 compl
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
 
+|  **Enemy**  | **Description**  |  **Sprite**  |
+|-------------|------------------|--------------|
+|Bubble buster|Strictly follows the player and if they are too much time alive, they will get mad, turning red and going faster and the final boss|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Zen-Chan.gif)|
+|Skel-Monsta|It is the invincible monster that appears after the time limit for a round has expired. It can only move vertically or horizontally at timed intervals. It can pass through walls, ceilings and floors, and speeds up until either the level is completed or a player is killed.|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Skel_Monster.gif)|
+
 ## Level 2
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round02_large.gif)
+
+|  **Enemy**  | **Description**  |  **Sprite**  |
+|-------------|------------------|--------------|
+|Bubble buster|Strictly follows the player and if they are too much time alive, they will get mad, turning red and going faster and the final boss|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Zen-Chan.gif)|
+|Skel-Monsta|It is the invincible monster that appears after the time limit for a round has expired. It can only move vertically or horizontally at timed intervals. It can pass through walls, ceilings and floors, and speeds up until either the level is completed or a player is killed.|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Skel_Monster.gif)|
 
 ## Level 3
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round03_large.gif)
 
+|  **Enemy**  | **Description**  |  **Sprite**  |
+|-------------|------------------|--------------|
+|Bubble buster|Strictly follows the player and if they are too much time alive, they will get mad, turning red and going faster and the final boss|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Zen-Chan.gif)|
+|Skel-Monsta|It is the invincible monster that appears after the time limit for a round has expired. It can only move vertically or horizontally at timed intervals. It can pass through walls, ceilings and floors, and speeds up until either the level is completed or a player is killed.|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Skel_Monster.gif)|
+
 ## Level 4
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round04_large.gif)
+
+|  **Enemy**  | **Description**  |  **Sprite**  |
+|-------------|------------------|--------------|
+|Bubble buster|Strictly follows the player and if they are too much time alive, they will get mad, turning red and going faster and the final boss|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Zen-Chan.gif)|
+|Skel-Monsta|It is the invincible monster that appears after the time limit for a round has expired. It can only move vertically or horizontally at timed intervals. It can pass through walls, ceilings and floors, and speeds up until either the level is completed or a player is killed.|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Skel_Monster.gif)|
 
 ## Final boss
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
 
+|  **Enemy**  | **Description**  |  **Sprite**  |
+|-------------|------------------|--------------|
+|Grumple gromit|This huge boss guards our heroes' girlfriends on level 100. He bounces diagonally around the final level, firing a wide arc of bottles at regular intervals. Unlike most other creatures he can only be injured by hitting him with lightning bolts, which Bub and Bob create by collecting the lightning vases on the upper platforms on this level. He takes many hits to kill, and flashes when taking damage..|![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Bubble_Bobble_enemy_Super_Drunk.gif)|
+
 ## Score items
 
 Even though the original game has several items, we chose 6 pieces of food to recreate:
 
-|  **Name**  | **Score**  |  **Image**  |
-|------------|------------|-------------|
+|  **Name**  | **Score**  |  **Sprite**  |
+|------------|------------|--------------|
 |Mushroom| 100 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Mushroom.png)|
 |Banana| 500 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Banana.png)|
 |Ice cream| 900 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Ice.png)|
 |Flan| 2000 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Flan.png)|
 |Cake| 2000 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Cake.png)|
 |Cherry| 700 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Cherry.png)|
-
 
 
 # Gameplay
@@ -71,7 +94,7 @@ Because of the selection of levels, there are just 3 enemies:
 
 * **Skel-Monsta**: If the stage is not cleared soon afterward, this invincible appears and pursues the player. The Skel-Monsta disappears after the player either defeats all the enemies or loses a life.
 
-* **Willy Whistle**: Its main form of attack utilizes the whiskey bottles they carry around, which they throw like a boomerang.
+* **Grumple Gromit**: Its main form of attack utilizes the whiskey bottles they carry around, which they throw like a boomerang.
 
 # Checkpoints
 
