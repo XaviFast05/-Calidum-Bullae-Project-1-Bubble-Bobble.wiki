@@ -2,11 +2,11 @@
 
 ![Logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQItNNOSG5jBAwCAXUvO6Dlp5ChRTTjKpI9BA&usqp=CAU)
 
-_(Nom Provisional) logo_
+_Calidum Bullae logo_
 
 # Team photo
 
-![](https://us-tuna-sounds-images.voicemod.net/fa303ca2-fb86-4d67-9b14-5e1a74657f14-1704515201295.jpg)
+![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Home-Images/GroupFoto.jpeg)
 
 # Team members
 
