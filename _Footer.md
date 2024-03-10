@@ -1,1 +1,1 @@
-We don't own any of the information or images of this wiki. Bubble Bobble and all of the content used for the wiki is a property of Taito. Every piece of content is used and can be used by anyone for non-commercial projects.
+We don't own any of the information or images of this wiki. Bubble Bobble and all of the content used for the wiki is a property of Taito Corporation. Every piece of content is used and can be used by anyone for non-commercial projects.
