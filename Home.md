@@ -1,8 +1,6 @@
 # Calidum Bullae Project 1: _Bubble Bobble_
 
-![Logo](https://encrypted-tbn0.gstatic.com
 ![logo bullae](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/assets/157905893/dee01314-12db-4e45-bb57-25b3ba39861d)
-/images?q=tbn:ANd9GcQItNNOSG5jBAwCAXUvO6Dlp5ChRTTjKpI9BA&usqp=CAU)
 
 _Calidum Bullae logo_
 
