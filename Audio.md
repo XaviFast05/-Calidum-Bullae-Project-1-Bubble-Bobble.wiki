@@ -1,5 +1,13 @@
 # Page Content
 
+* [Game music](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Audio#game-music)
+* [Sound effects](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Audio#sound-effects)
+  - [Intro](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Audio#intro)
+  - [Characters](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Audio#characters)
+  - [Enemies](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Audio#enemies)
+  - [Items](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Audio#items)
+  - [Ending](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/Audio#ending)
+
 # Game music
 [Music folder](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/tree/main/BubbleBobbleAudio/Music)
 |  **Music Track**  |  **Scene**  |  **Where it plays**  |
@@ -46,4 +54,12 @@
 ## Ending
 * [All cleared FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Ending/AllClearedFX.wav)
 * [Halley's comet FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Ending/HalleysCometFX.wav)
+
+1. [Home](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki)
+2. [General Analysis](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/General-Analysis)
+3. [Design](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Design)
+4. [UI](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/UI)
+5. Audio
+6. [Art](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Art)
+7. [External Links](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/External-Links)
 
