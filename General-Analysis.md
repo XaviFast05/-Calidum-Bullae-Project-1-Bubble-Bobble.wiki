@@ -48,13 +48,19 @@ _Bubble Bobble motherboard_
 
 # History of the game
 
-Bubble Bobble, created by Fukio Mitsuji, a game designer at Taito, aimed to elevate the company's output following Mitsuji's disappointment with their previous games. 
+Bubble Bobble, created by Fukio Mitsuji, a game designer at Taito, aimed to elevate the company's output following Mitsuji's disappointment with their previous games.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Taito_logo.svg/320px-Taito_logo.svg.png)
+
+_Taito logo_
 
 Inspired by Namco's titles, Mitsuji developed a platform game with cute characters and a focus on bubbles as the central gameplay mechanic. After brainstorming over 100 ideas, Mitsuji settled on the concept of bubbles, envisioning players popping them in a thrilling manner. 
 
 Originally, he considered a robot protagonist but opted for dinosaurs for their cooler appeal. Mitsuji dedicated himself to constantly refining the game, drawing inspiration from Taito's earlier title, Chack'n Pop, and implementing multiple endings to cater to couples. Bubble Bobble was released in Japan in June 1986 and globally later that year, becoming a hit worldwide. 
 
 Taito licensed the game for distribution in the United States and Europe, further extending its popularity.
+
+Thanks to the success that Bubble Bobble achieved, it was ported to numerous home consoles like the NES.
 
 
 
