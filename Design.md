@@ -32,6 +32,21 @@ Although the whole game is composed of 100 levels, in our recreation are 5 compl
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
 
+## Score items
+
+Even though the original game has several items, we chose 6 pieces of food to recreate:
+
+|  **Name**  | **Score**  |  **Image**  |
+|------------|------------|-------------|
+|Mushroom| 100 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Mushroom.png)|
+|Banana| 500 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Banana.png)|
+|Ice cream| 900 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Ice.png)|
+|Flan| 2000 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Flan.png)|
+|Cake| 2000 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Cake.png)|
+|Cherry| 700 |![](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/Resources/Design-Images/Cherry.png)|
+
+
+
 # Gameplay
 In the game, each player takes control of one of the two dragons, maneuvering them across platforms, descending to lower levels, and leaping over gaps. Each level is confined to a single screen without left/right scrolling; however, players can drop through gaps at the bottom to reappear at the top. To progress, players must defeat a set number of enemies on each level by trapping them in bubbles and popping the bubbles upon collision. Defeated enemies transform into food items, granting extra points, with higher scores awarded for dispatching multiple enemies simultaneously. Bubbles have a limited lifespan before bursting, but players can use them as makeshift platforms to access unreachable areas. Occasionally, magic items appear, providing special abilities when collected. Special bubbles with elemental powers (fire, water, lightning) can also be utilized to attack enemies.
 
