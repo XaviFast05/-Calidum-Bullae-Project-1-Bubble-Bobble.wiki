@@ -37,13 +37,13 @@
 * [Super drunk attack FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Enemies/SuperDrunkAttackFX.wav)
 
 ## Items
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Grab fruit FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Items/GrabFruitFX.wav)
+* [Grab gem FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Items/GrabGemFX.wav)
+* [Grab item FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Items/GrabItemFX.wav)
+* [Big food FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Items/BigFoodFX.wav)
+* [Chack n'Heart FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Items/Chack-nHeartFX.wav)
 
 ## Ending
-* []()
-* []()
+* [All cleared FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Ending/AllClearedFX.wav)
+* [Halley's comet FX](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/blob/main/BubbleBobbleAudio/SoundEffects/Ending/HalleysCometFX.wav)
 
