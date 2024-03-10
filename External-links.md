@@ -13,3 +13,12 @@ This page serves to organize external links by sections, indicating the pages us
 * [Romstar](https://en.wikipedia.org/wiki/Romstar) Wikipedia page
 * [Nightmare in the Dark](https://en.wikipedia.org/wiki/Nightmare_in_the_Dark) Wikipedia page
 * [Paon](https://en.wikipedia.org/wiki/Paon_DP) Wikipedia page
+
+
+1. [Home](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki)
+2. [General Analysis](https://github.com/XaviFast05/-Calidum-Bullae-Project-1-Bubble-Bobble/wiki/General-Analysis)
+3. [Design](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Design)
+4. [UI](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/UI)
+5. [Audio](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Audio)
+6. [Art](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/Art)
+7. External Links
