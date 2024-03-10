@@ -1,8 +1,8 @@
 # Page Content
-1. [Genre](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis/_edit#genre)
-2. [Similar games](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis/_edit#similar-games)
-3. [Technical Profile](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis/_edit#technical-profile)
-4. [History of the game](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis/_edit#history-of-the-game)
+1. [Genre](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis#genre)
+2. [Similar games](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis#similar-games)
+3. [Technical Profile](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis#technical-profile)
+4. [History of the game](https://github.com/XaviFast05/-NomProvisional-Project-1-Bubble-Bobble/wiki/General-Analysis#history-of-the-game)
 
 ![](https://i.etsystatic.com/12076554/r/il/8255b6/1170430277/il_570xN.1170430277_5pkk.jpg)
 
