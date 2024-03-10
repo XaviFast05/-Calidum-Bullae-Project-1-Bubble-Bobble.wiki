@@ -13,11 +13,3 @@ This page serves to organize external links by sections, indicating the pages us
 * [Romstar](https://en.wikipedia.org/wiki/Romstar) Wikipedia page
 * [Nightmare in the Dark](https://en.wikipedia.org/wiki/Nightmare_in_the_Dark) Wikipedia page
 * [Paon](https://en.wikipedia.org/wiki/Paon_DP) Wikipedia page
-
-# Design Section
-
-# UI Section
-
-# Audio Section
-
-# Art Section
