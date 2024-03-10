@@ -1,8 +1,12 @@
+# Page content
+
+
+
+# Menus
+
 As many games, Bubble Bobble has it's own unice ui an menu's system, here we will analyse every aspect of the game's user inteface.
 
-## Menus
-
-Workflow of menus:
+## Workflow of menus:
 
 When you open the  game, the first menu to appear is the title menu
 
